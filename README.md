@@ -1,4 +1,4 @@
-# Hey there, I'm GlitchyGuy101 👋
+# Hey there, I'm Shravan 👋
 
 Welcome to my GitHub profile! I'm a passionate developer with a love for clean code, innovative solutions, and continuous learning.
 
@@ -63,14 +63,7 @@ A practice repository for Git fundamentals and version control workflows.
 
 I'd love to collaborate or just chat about tech!
 
-- 💼 [LinkedIn]([https://linkedin.com/in/yourprofile](https://www.linkedin.com/in/shravan-ambavale-67362a311/))
-
-
-## ⚡ Fun Facts
-
-- I'm passionate about AI/ML and their real-world applications
-- I love contributing to open-source projects
-- When I'm not coding, you'll find me [your hobby]
+- 💼 [LinkedIn](https://www.linkedin.com/in/shravan-ambavale-67362a311/)
 
 ---
 
